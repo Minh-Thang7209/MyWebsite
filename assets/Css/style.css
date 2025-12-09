@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+input[type= "search"], input[type= "text"], input[type="password"]{
+    border: solid 1px #f2f2f2;
+    width: 60%;
+    padding: 8px;
+}
+
+html, body{
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+a, a:hover{
+    outline: none;
+    text-decoration: underline;
+    color: #99cc33;
+}
+
+h1{
+    font: bold 150% 'centry-gothic', sans-serif;
+    color: #003300;
+    margin: 0 0 0 9px;
+    letter-spacing: 0.1em;
+}
+
+p{
+    padding: 0 0 20px 0;
+    line-height: 1.7em;
+}
+
+.header{
+    background-color: #66FF66;
+    height: 180px;
+    font-size: 0.8em;
+    margin-left: 0px;
+    margin-right: 0px;
+    min-width: 900px;
+}
+
+.logo{
+    width: 880px;
+    padding-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.logo h1, .logo h1 a, .logo h1 a:hover{
+    font: normal 200% "centry-gothic", sans-serif;
+    color: #003300;
+    margin: 0 0 0 9px;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+}
+
+.logo h2{
+    font-size: 0.9em;
+    margin: 4px 0 0 9px;
+}
+
+.menu{
+    width: 900px;
+    height: 46px;
+}
+
+.menu li{
+    float: left;
+    list-style: none;
+    padding: 0 0 0 9px;
+    margin: 1px 2px 0 0;
+}
+
+.menu li a{
+    font: normal 100% 'trebuchet ms', san-serif;
+    display: block;
+    height: 20px;
+    padding: 6px 35px 5px 28px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu li a:hover{
+    transform: scale(1.5);
+}
+
+.menu ul li.active a{
+    background-color: #000;
+}
+
+.site_content{
+    width: auto;
+    overflow: hidden;
+    margin:20px auto 0 auto;
+    background-color: white;
+} 
+
+.sidebar{
+    float: right;
+    width: 254px;
+}
+
+.block{
+    margin: 252px;
+    padding: 5%;
+    margin: 0 0 16px 0;
+    border: solid 1px #f2f2f2;
+    border-radius: 5px;
+    background-color: #f9f9f9; 
+}
+
+.button{
+    padding: 8px;
+    background-color: white;
+    cursor: pointer;
+    border: none;
+    width: 20%;
+}
+
+.sidebar h2{
+    font: normal 140% 'centry-gothic', arial;
+    color: #003300;
+}
+
+.passreg{
+    font-size: 0.7em;
+    margin-top: 3%;
+    margin-left: 3%;
+}
+
+.content{
+    text-align: left;
+    width: 620px;
+    padding: 0 0 0 5px;
+    float: left;
+}
+
+.content img{
+    border: 5px solid #fafafa;
+    box-shadow: 1px 1px 3px 2px #888;
+    height: 100px;
+    width: auto;
+    margin: 15px 5px 15px 5px;
+}
+
+hr {
+  border-top: solid 2px white;
+}
+
+.footer{
+    width: 100%;
+    height: 100px;
+    padding: 28px 0 5px 0;
+    text-align: center;
+    background-color: #66FF66;
+    color: #003300;
+    font-size: 0.7em;
+    margin-top: auto;
+}
+
+.posts h2 a, h2 a:hover{
+    text-decoration: none;
+    font: normal 140% 'centry-gothic', arial;
+    color: #003300;
+}
+
+.posts_content{
+    font:normal 100% 'trebuchet ms', san-serif;
+    color: #003300;
+}
